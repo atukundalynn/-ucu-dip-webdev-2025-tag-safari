@@ -1,0 +1,5 @@
+# UCU Student Handbook (Tag Safari)
+
+This project was part of Week 3 Lab, exploring common HTML tags through a single structured page. I practiced text formatting, links, lists, images, tables, and forms while also applying semantic elements such as `<header>`, `<nav>`, `<main>`, `<section>`, `<aside>`, and `<footer>`.  
+New tags for me included `<abbr>`, `<kbd>`, `<figure>`, `<figcaption>`, and `<details>`.  
+Accessibility tips I applied: (1) ensuring each input field has a `<label for="">` for screen readers, and (2) using `alt` text on images and `rel="noopener"` on external links for safer navigation.
